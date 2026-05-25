@@ -1,0 +1,48 @@
+{
+  "name": "perf-reviewer",
+  "version": "1.0.0",
+  "description": "Lightweight frontend performance review SDK — collect runtime signals and generate developer-friendly reports",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "frontend",
+    "performance",
+    "web-vitals",
+    "core-web-vitals",
+    "monitoring",
+    "typescript",
+    "report",
+    "rum"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "web-vitals": "^5.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "happy-dom": "^20.9.0",
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.3",
+    "vitest": "^3.2.4"
+  }
+}
